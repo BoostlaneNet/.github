@@ -5,7 +5,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BoostlaneNet/.github/main/profile/boostlane-mascot-lani-waving-dark.svg">
-  <img src="https://raw.githubusercontent.com/BoostlaneNet/.github/main/profile/boostlane-mascot-lani-waving.svg" alt="Lani, the Boostlane mascot,waving hello" width="140" align="right">
+  <img src="https://raw.githubusercontent.com/BoostlaneNet/.github/main/profile/boostlane-mascot-lani-waving.svg" alt="Lani, the Boostlane mascot, waving hello" width="140" align="right">
 </picture>
 
   Boostlane is a remote Shopify agency based in
