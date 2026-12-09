@@ -1,4 +1,12 @@
- # Boostlane
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BoostlaneNet/.github/main/profile/boostlane-logo-horizontal-reverse.svg">
+  <img src="https://raw.githubusercontent.com/BoostlaneNet/.github/main/profile/boostlane-logo-horizontal.svg" alt="Boostlane" width="320">
+</picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/BoostlaneNet/.github/main/profile/boostlane-mascot-lani-waving-dark.svg">
+  <img src="https://raw.githubusercontent.com/BoostlaneNet/.github/main/profile/boostlane-mascot-lani-waving.svg" alt="Lani, the Boostlane mascot,waving hello" width="140" align="right">
+</picture>
 
   Boostlane is a remote Shopify agency based in
   Metro Manila, Philippines, working with stores
